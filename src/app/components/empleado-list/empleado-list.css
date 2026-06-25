@@ -1,0 +1,4 @@
+.styled-table { width: 100%; border-collapse: collapse; border: 2px solid black; }
+.styled-table th, .styled-table td { border: 1px solid black; padding: 8px; text-align: left; }
+.styled-table th { background-color: #d3d3d3; }
+a { color: blue; text-decoration: underline; cursor: pointer; }

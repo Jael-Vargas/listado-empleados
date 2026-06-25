@@ -1,12 +1,13 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { HeaderComponent } from './components/header/header';
+import { EmpleadoFormComponent } from './components/empleado-form/empleado-form';
+import { EmpleadoListComponent } from './components/empleado-list/empleado-list';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [HeaderComponent, EmpleadoFormComponent, EmpleadoListComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('listado-empleados');
-}
+export class AppComponent {}

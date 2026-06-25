@@ -1,0 +1,30 @@
+<div class="form-container">
+  <fieldset>
+    <legend>Registro</legend>
+    <form (ngSubmit)="agregar()">
+
+      <label>Num. Empleado:</label>
+      <input type="text" [(ngModel)]="empleado.numEmpleado" name="num" required>
+
+      <label>Nombre:</label>
+      <input type="text" [(ngModel)]="empleado.nombre" name="nombre" required>
+
+      <label>Correo:</label>
+      <input type="email" [(ngModel)]="empleado.correo" name="correo" required>
+
+      <label>Teléfono:</label>
+      <input type="text" [(ngModel)]="empleado.telefono" name="tel" required>
+
+      <label>Fecha de Nacimiento:</label>
+      <input type="date" [(ngModel)]="empleado.fechaNacimiento" name="fecha" required>
+
+      <div class="radio-group">
+        <label>Sexo:</label>
+        <input type="radio" value="Masculino" [(ngModel)]="empleado.sexo" name="sexo"> Masculino
+        <input type="radio" value="Femenino" [(ngModel)]="empleado.sexo" name="sexo"> Femenino
+
+        <button type="submit">Agregar</button>
+      </div>
+    </form>
+  </fieldset>
+</div>

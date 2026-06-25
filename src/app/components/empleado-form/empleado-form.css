@@ -1,0 +1,7 @@
+.form-container fieldset { border: 2px solid black; padding: 20px; margin-bottom: 20px; }
+label { display: block; margin-top: 10px; font-weight: bold;}
+input[type="text"], input[type="email"], input[type="date"] {
+  width: 100%; box-sizing: border-box; padding: 5px; margin-top: 5px; border: 2px solid black;
+}
+.radio-group { margin-top: 15px; display: flex; align-items: center; gap: 10px; }
+button { margin-left: auto; padding: 5px 20px; border: 2px solid black; background: white; font-weight: bold; cursor: pointer; }
